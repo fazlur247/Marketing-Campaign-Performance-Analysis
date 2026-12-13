@@ -1,0 +1,21 @@
+campaign_id,campaign_name,objective,budget_inr
+101,"New Year Offer - Facebook",Sales,200000
+102,"Brand Awareness - Facebook",Awareness,700000
+103,"Lead Form - Facebook",Leads,600000
+104,"Reels Promo - Instagram",Awareness,500000
+105,"Influencer Push - Instagram",Sales,500000
+106,"Story Ads - Instagram",Leads,800000
+107,"Search Brand - Google",Sales,200000
+108,"Search Generic - Google",Leads,600000
+109,"Shopping Ads - Google",Sales,300000
+110,"Display Retarget - Google",Sales,200000
+111,"Welcome Series - Email",Leads,500000
+112,"Weekly Newsletter - Email",Awareness,800000
+113,"Cart Reminder - Email",Sales,700000
+114,"Festive Mailer - Email",Sales,700000
+115,"Product Demo - YouTube",Awareness,700000
+116,"Pre-roll Brand - YouTube",Awareness,700000
+117,"Shorts Promo - YouTube",Leads,500000
+118,"B2B Leads - LinkedIn",Leads,200000
+119,"Webinar Invite - LinkedIn",Leads,700000
+120,"Thought Leadership - LinkedIn",Awareness,500000
